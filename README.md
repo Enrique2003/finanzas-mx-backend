@@ -31,3 +31,8 @@ API REST de Finanzas MX: plataforma informativa de ahorro e inversión para Méx
 
 ## Decisiones de arquitectura
 Ver `docs/adr/`.
+
+## Licencia
+© 2026 Enrique Montaño Espinoza. Todos los derechos reservados.
+Código publicado solo para consulta y evaluación; no se permite su reutilización
+sin autorización por escrito. Ver [LICENSE](LICENSE).
