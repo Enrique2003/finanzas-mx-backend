@@ -1,0 +1,24 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+
+# Configuración local y secretos
+.env
+*.env
+application-local.yml
+application-local.properties
+
+# SO
+.DS_Store
+Thumbs.db
+*.log

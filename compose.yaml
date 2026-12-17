@@ -1,0 +1,17 @@
+# PostgreSQL para desarrollo local.
+# Spring Boot lo levanta solo al arrancar la app (spring-boot-docker-compose).
+# Credenciales SOLO para desarrollo local.
+services:
+  postgres:
+    image: 'postgres:17'
+    environment:
+      - 'POSTGRES_DB=finanzasmx'
+      - 'POSTGRES_USER=finanzasmx'
+      - 'POSTGRES_PASSWORD=finanzasmx_dev'
+    ports:
+      - '5432:5432'
+    volumes:
+      - 'finanzasmx-pgdata:/var/lib/postgresql/data'
+
+volumes:
+  finanzasmx-pgdata:
